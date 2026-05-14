@@ -84,7 +84,7 @@ const LoginForm = () => {
   return (
     <div className="login-form-container">
       <img
-        src="https://oigoa.com/wp-content/uploads/Oi-Goa-Logo.png"
+        src="https://res.cloudinary.com/dhecty2l8/image/upload/v1778734032/WhatsApp_Image_2026-05-14_at_10.08.47_AM_efodjs.jpg"
         className="login-website-logo-mobile-img"
         alt="website logo"
       />
