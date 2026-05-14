@@ -1,0 +1,23 @@
+.not-found-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #ffffff;
+  padding: 20px;
+}
+
+.not-found {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Small Devices */
+
+@media screen and (max-width: 768px) {
+  .not-found {
+    max-width: 320px;
+  }
+}

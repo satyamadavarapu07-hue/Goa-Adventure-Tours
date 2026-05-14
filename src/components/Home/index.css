@@ -1,0 +1,379 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+/* HERO SECTION */
+
+.home {
+  background-image:  linear-gradient(
+      rgba(0, 0, 0, 0.4),
+      rgba(0, 0, 0, 0.4)
+    ),url("https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Z29hfGVufDB8fDB8fHww");
+
+  min-height: 60vh;
+
+  background-size: cover;
+
+  background-position: center;
+
+  background-repeat: no-repeat;
+
+  color: white;
+
+  text-align: center;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 20px;
+}
+
+.home-heading {
+  font-size: 50px;
+  color:white;
+  margin-bottom: 20px;
+}
+
+.home p {
+  font-size: 22px;
+
+  margin-bottom: 20px;
+}
+
+.home-button {
+  width: 280px;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  border: none;
+
+  background-color: rgb(86, 152, 152);
+
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  transition: 0.3s;
+}
+
+.home-button:hover {
+  background-color: skyblue;
+}
+
+/* WHY CHOOSE US */
+
+.why-us-container {
+  display: flex;
+  color: white;
+  width: 100%;
+}
+
+/* LEFT SECTION */
+
+.left-section {
+  width: 40%;
+
+  background-image: linear-gradient(
+      rgba(0, 0, 0, 0.4),
+      rgba(0, 0, 0, 0.4)
+    ), url("https://tailormadejourney.com/wp-content/uploads/2021/02/Goa-2.jpg");
+
+  background-size: cover;
+
+  background-position: center;
+
+  background-repeat: no-repeat;
+
+  color: white;
+
+  padding: 80px 40px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+}
+
+
+.left-section p {
+  font-size: 20px;
+
+  margin-bottom: 10px;
+}
+
+.left-section h2 {
+  font-size: 45px;
+  color: white;
+  margin-bottom: 25px;
+}
+
+/* BUTTON */
+
+.btn {
+  background-color: rgb(29, 51, 52);
+
+  color: white;
+
+  border: none;
+
+  padding: 14px 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 10px;
+
+  cursor: pointer;
+
+  border-radius: 8px;
+
+  width: fit-content;
+
+  margin: 20px auto;   /* add this */
+
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: skyblue;
+}
+
+.whatsapp-icon {
+  width: 28px;
+
+  height: 28px;
+}
+
+/* RIGHT SECTION */
+
+.right-section {
+  width: 60%;
+
+  background-color: #063b37;
+
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 30px;
+
+  padding: 50px;
+}
+
+/* CARD */
+
+.card {
+  text-align: center;
+
+  color: white;
+}
+
+.hover {
+  padding: 15px;
+
+  border-radius: 10px;
+
+  transition: 0.3s;
+}
+
+.hover:hover {
+  background-color: rgb(68, 121, 105);
+}
+
+.icon {
+  font-size: 45px;
+
+  margin-bottom: 15px;
+}
+
+.card h2 {
+  font-size: 28px;
+
+  margin-bottom: 15px;
+}
+
+.card p {
+  font-size: 16px;
+
+  line-height: 1.6;
+}
+
+/* PACKAGE SECTION */
+
+.packages {
+  text-align: center;
+
+  margin-top: 40px;
+
+  color: #063b37;
+
+  font-size: 38px;
+}
+
+.packages-para {
+  text-align: center;
+
+  color: maroon;
+
+  margin: 20px auto;
+
+  width: 90%;
+
+  line-height: 1.6;
+}
+
+.trip-packages-head {
+  color: blue;
+
+  margin-bottom: 20px;
+
+  text-align: center;
+}
+
+/* IMAGES */
+
+.images-container {
+  width: 95%;
+
+  margin: 40px auto;
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 30px;
+}
+
+.four-images {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 10px;
+}
+
+.image {
+  width: 100%;
+
+  height: 220px;
+
+  object-fit: cover;
+
+  border-radius: 10px;
+}
+
+
+/* TABLET RESPONSIVE */
+
+
+@media screen and (max-width: 992px) {
+
+  .why-us-container {
+    flex-direction: column;
+  }
+
+  .left-section,
+  .right-section {
+    width: 100%;
+  }
+
+  .right-section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .images-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home-heading {
+    font-size: 40px;
+  }
+}
+
+/* Mobile view */
+
+
+@media screen and (max-width: 768px) {
+
+  .home {
+    min-height: 50vh;
+
+    padding: 20px;
+  }
+
+  .home-heading {
+    font-size: 30px;
+  }
+
+  .home p {
+    font-size: 16px;
+  }
+
+  .home-button {
+    width: 100%;
+
+    max-width: 300px;
+  }
+
+  .left-section {
+    padding: 50px 20px;
+
+    text-align: center;
+
+    align-items: center;
+  }
+
+  .left-section h2 {
+    font-size: 32px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .right-section {
+    grid-template-columns: 1fr;
+
+    padding: 30px 20px;
+  }
+
+  .card h2 {
+    font-size: 24px;
+  }
+
+  .packages {
+    font-size: 28px;
+  }
+
+  .images-container {
+    grid-template-columns: 1fr;
+  }
+
+  .four-images {
+    grid-template-columns: 1fr;
+  }
+
+  .image {
+    height: 250px;
+  }
+}
