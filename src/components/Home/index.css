@@ -9,7 +9,9 @@ body {
   overflow-x: hidden;
 }
 
-/* HERO SECTION */
+.home-container {
+  padding-top: 50px;
+}
 
 .home {
   background-image:  linear-gradient(
@@ -76,7 +78,7 @@ body {
   background-color: skyblue;
 }
 
-/* WHY CHOOSE US */
+
 
 .why-us-container {
   display: flex;
@@ -84,7 +86,7 @@ body {
   width: 100%;
 }
 
-/* LEFT SECTION */
+
 
 .left-section {
   width: 40%;
@@ -124,7 +126,7 @@ body {
   margin-bottom: 25px;
 }
 
-/* BUTTON */
+
 
 .btn {
   background-color: rgb(29, 51, 52);
@@ -149,7 +151,7 @@ body {
 
   width: fit-content;
 
-  margin: 20px auto;   /* add this */
+  margin: 20px auto;  
 
   transition: 0.3s;
 }
@@ -180,7 +182,7 @@ body {
   padding: 50px;
 }
 
-/* CARD */
+
 
 .card {
   text-align: center;
@@ -250,7 +252,7 @@ body {
   text-align: center;
 }
 
-/* IMAGES */
+
 
 .images-container {
   width: 95%;

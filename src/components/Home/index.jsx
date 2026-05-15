@@ -21,6 +21,7 @@ const Home = () => {
     return(
         <>
         <Header/>
+        <div className="home-container">
         <div className="home">
             <h2 className="home-heading">BEST GOA TOUR PACKAGES</h2>
             <p>Planning Goa Trip. Pay 30% less then Actual value on Full Tour.</p>
@@ -90,6 +91,9 @@ const Home = () => {
         <Packages/>
         <CustomerReviews/>
         <Footer />
+        </div>
+
+        
     
         </>
     )

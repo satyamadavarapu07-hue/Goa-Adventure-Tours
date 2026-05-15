@@ -1,5 +1,5 @@
 import {useState} from 'react'
-import {useNavigate, Navigate} from 'react-router'
+import {useNavigate, Navigate} from 'react-router-dom'
 import Cookies from 'js-cookie'
 
 import './index.css'
@@ -82,32 +82,47 @@ const LoginForm = () => {
   }
 
   return (
-    <div className="login-form-container">
+  <div className="login-form-container">
+
+    {/* Side Login Image */}
+
+    <img
+      src="https://t3.ftcdn.net/jpg/03/52/75/90/360_F_352759000_F6YRktcusEhwnszjokBQodmAD3dO25P7.jpg"
+      className="login-img"
+      alt="website login"
+    />
+
+    {/* Form */}
+
+    <form className="form-container" onSubmit={submitForm}>
+
+      {/* Mobile Logo */}
+
       <img
         src="https://res.cloudinary.com/dhecty2l8/image/upload/v1778734032/WhatsApp_Image_2026-05-14_at_10.08.47_AM_efodjs.jpg"
         className="login-website-logo-mobile-img"
         alt="website logo"
       />
+
+      {/* Desktop Logo */}
+
       <img
-        src="https://t3.ftcdn.net/jpg/03/52/75/90/360_F_352759000_F6YRktcusEhwnszjokBQodmAD3dO25P7.jpg"
-        className="login-img"
-        alt="website login"
+        src="https://res.cloudinary.com/dhecty2l8/image/upload/v1778734032/WhatsApp_Image_2026-05-14_at_10.08.47_AM_efodjs.jpg"
+        className="login-website-logo-desktop-img"
+        alt="website logo"
       />
-      <form className="form-container" onSubmit={submitForm}>
-        <img
-          src="https://res.cloudinary.com/dhecty2l8/image/upload/v1778734032/WhatsApp_Image_2026-05-14_at_10.08.47_AM_efodjs.jpg"
-          className="login-website-logo-desktop-img"
-          alt="website logo"
-        />
-        <div className="input-container">{renderUsernameField()}</div>
-        <div className="input-container">{renderPasswordField()}</div>
-        <button type="submit" className="login-button">
-          Login
-        </button>
-        {showSubmitError && <p className="error-message">*{errorMsg}</p>}
-      </form>
-    </div>
-  )
+
+      <div className="input-container">{renderUsernameField()}</div>
+
+      <div className="input-container">{renderPasswordField()}</div>
+
+      <button type="submit" className="login-button">Login</button>
+
+      {showSubmitError && (<p className="error-message">*{errorMsg}</p>)}
+
+    </form>
+  </div>
+)
 }
 
 export default LoginForm

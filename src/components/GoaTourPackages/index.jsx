@@ -1,6 +1,6 @@
 import packagesData from '../../data/packages.json'
 import Header from '../Header'
-import {useNavigate} from 'react-router'
+import {useNavigate} from 'react-router-dom'
 
 import './index.css'
 

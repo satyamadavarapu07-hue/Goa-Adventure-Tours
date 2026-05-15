@@ -86,31 +86,47 @@
 /* Mobile */
 
 @media screen and (max-width: 768px) {
+
   .header-container {
-    padding: 15px;
+    padding: 10px 12px;
   }
 
   .website-logo {
-    width: 70px;
+    width: 55px;
   }
 
   .nav-container {
-    flex-direction: column;
-    gap: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
   }
 
   .ul-list {
-    flex-direction: column;
-    gap: 15px;
-    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+
+    width: auto;
     text-align: center;
   }
 
   .ul-list li {
-    width: 100%;
+    width: auto;
+  }
+
+  .ul-list a {
+    font-size: 11px;
+    font-weight: 600;
   }
 
   .logout {
-    width: 120px;
+    width: 70px;
+    padding: 6px;
+    font-size: 11px;
   }
 }

@@ -2,35 +2,35 @@
   {
     "id": 1,
     "title": "North Goa Beach Tour",
-    "imageUrl": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2",
+    "imageUrl": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800",
     "description": "Enjoy Baga, Calangute, and Anjuna beaches with nightlife and water sports.",
     "price": "₹12,999"
   },
   {
     "id": 2,
     "title": "South Goa Luxury Trip",
-    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
     "description": "Experience peaceful beaches, churches, and luxury resorts in South Goa.",
     "price": "₹18,499"
   },
   {
     "id": 3,
     "title": "Goa Honeymoon Package",
-    "imageUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb",
+    "imageUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800",
     "description": "Romantic candlelight dinners, beach resorts, and sunset cruises.",
     "price": "₹24,999"
   },
   {
     "id": 4,
     "title": "Adventure Goa Package",
-    "imageUrl": "https://images.unsplash.com/photo-1526772662000-3f88f10405ff",
+    "imageUrl": "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=800",
     "description": "Scuba diving, parasailing, jet skiing, and trekking adventures.",
     "price": "₹15,999"
   },
   {
     "id": 5,
     "title": "Family Goa Vacation",
-    "imageUrl": "https://images.unsplash.com/photo-1493558103817-58b2924bce98",
+    "imageUrl": "https://images.unsplash.com/photo-1493558103817-58b2924bce98?w=800",
     "description": "Perfect family trip with sightseeing, cruises, and beach activities.",
     "price": "₹20,499"
   }

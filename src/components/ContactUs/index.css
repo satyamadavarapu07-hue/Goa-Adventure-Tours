@@ -124,6 +124,11 @@
 /* Tablet */
 
 @media screen and (max-width: 992px) {
+
+  .contact-section {
+    padding: 190px 30px 50px;
+  }
+
   .main-heading {
     font-size: 42px;
   }
@@ -154,11 +159,12 @@
   }
 }
 
-/*  Mobile */
+/* Mobile */
 
 @media screen and (max-width: 768px) {
+
   .contact-section {
-    padding: 50px 20px;
+    padding: 110px 20px 40px;
   }
 
   .main-heading {

@@ -3,11 +3,16 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+
+  min-height: 100vh;
   width: 90%;
   max-width: 1110px;
+
   margin: auto;
+  padding: 20px;
 }
+
+/* Desktop */
 
 @media screen and (min-width: 992px) {
   .login-form-container {
@@ -16,21 +21,21 @@
   }
 }
 
+/* Mobile Logo */
+
 .login-website-logo-mobile-img {
-  width: 165px;
-  margin-top: 50px;
-  margin-bottom: 35px;
+  width: 120px;
+  margin-bottom: 20px;
+  display: none;
 }
 
-@media screen and (min-width: 992px) {
-  .login-website-logo-mobile-img {
-    display: none;
-  }
-}
+/* Login Side Image */
 
 .login-img {
-  width: 278px;
+  width: 280px;
 }
+
+/* Desktop Login Image */
 
 @media screen and (min-width: 992px) {
   .login-img {
@@ -41,98 +46,198 @@
   }
 }
 
+/* Desktop Logo */
+
 .login-website-logo-desktop-img {
   width: 185px;
+  margin-bottom: 10px;
 }
 
+/* Hide Desktop Logo On Mobile */
+
 @media screen and (max-width: 991px) {
+
   .login-website-logo-desktop-img {
     display: none;
   }
+
+  .login-website-logo-mobile-img {
+    display: block;
+    align-self: center;
+  }
+
+  .login-img {
+    display: none;
+  }
 }
+
+/* Form */
 
 .form-container {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 20px;
-  border-radius: 8px;
+
   width: 100%;
   max-width: 350px;
+
+  padding: 25px;
+  border-radius: 10px;
+
+  background-color: #ffffff;
 }
+
+/* Desktop Form */
 
 @media screen and (min-width: 992px) {
   .form-container {
     width: 350px;
+
     flex-shrink: 0;
+
+    padding: 64px 48px;
+
     box-shadow: 0px 8px 40px rgba(7, 7, 7, 0.08);
-    padding: 64px 48px 64px 48px;
   }
 }
+
+/* Input Container */
 
 .input-container {
   display: flex;
   flex-direction: column;
+
   margin-top: 20px;
   width: 100%;
 }
 
+/* Labels */
+
 .input-label {
-  margin-bottom: 0px;
+  margin-bottom: 5px;
+
   font-family: 'Roboto';
   font-weight: bold;
   font-size: 12px;
   line-height: 16px;
+
   color: #475569;
 }
 
-.username-input-field {
+/* Input Fields */
+
+.username-input-field,
+.password-input-field {
   font-size: 14px;
-  height: 40px;
+
+  height: 42px;
+
   border: 1px solid #d7dfe9;
   background-color: #e2e8f0;
+
   color: #64748b;
-  border-radius: 2px;
-  margin-top: 5px;
-  padding: 8px 16px 8px 16px;
+
+  border-radius: 4px;
+
+  padding: 8px 16px;
+
   outline: none;
 }
 
-.password-input-field {
-  font-size: 14px;
-  height: 40px;
-  border: 1px solid #d7dfe9;
-  background-color: #e2e8f0;
-  color: #64748b;
-  border-radius: 2px;
-  margin-top: 5px;
-  padding: 8px 16px 8px 16px;
-  outline: none;
-}
 
 .login-button {
   font-family: 'Roboto';
   font-weight: bold;
   font-size: 14px;
+
   color: #ffffff;
-  height: 40px;
+
+  height: 42px;
   width: 100%;
-  margin-top: 20px;
-  margin-bottom: 2px;
+
+  margin-top: 24px;
+
   background-color: #008033;
+
   border-radius: 8px;
   border: none;
+
   cursor: pointer;
-  outline: none;
+
+  transition: 0.3s;
 }
+
+.login-button:hover {
+  background-color: #006622;
+}
+
+/* Error */
 
 .error-message {
   align-self: start;
-  font-size: 12px;
-  margin-top: 3px;
-  margin-bottom: 0px;
+
+  margin-top: 5px;
+
   font-family: 'Roboto';
   font-size: 12px;
   line-height: 16px;
+
   color: #ff0b37;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 991px) {
+
+  .login-website-logo-desktop-img {
+    display: none;
+  }
+
+  .login-website-logo-mobile-img {
+    display: block;
+    align-self: center;
+  }
+
+  .login-img {
+    width: 220px;
+    margin-bottom: 20px;
+    display: block;
+  }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 768px) {
+
+  .login-form-container {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .form-container {
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .login-website-logo-mobile-img {
+    width: 100px;
+  }
+
+  .input-label {
+    font-size: 11px;
+  }
+
+  .username-input-field,
+  .password-input-field {
+    height: 40px;
+    font-size: 13px;
+  }
+
+  .login-button {
+    height: 40px;
+    font-size: 13px;
+  }
+  .login-img {
+    width: 180px;
+  }
 }
