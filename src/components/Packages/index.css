@@ -18,13 +18,17 @@
 
 .package-card {
   width: 100%;
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 .package-title {
   text-align: center;
   font-size: 25px;
   margin-bottom: 25px;
-  font-weight:400;
+  font-weight: 400;
   color: #000;
 }
 
@@ -67,8 +71,7 @@
   justify-content: space-between;
   align-items: center;
 
-  margin-top: 25px;
-  margin-bottom: 20px;
+  padding: 20px;
 }
 
 .reviews-text {
@@ -87,7 +90,7 @@
 }
 
 .features-list {
-  list-style-type: none;
+  list-style: none;
 }
 
 .feature-item {
@@ -95,7 +98,7 @@
   align-items: center;
   gap: 15px;
 
-  padding: 16px 0;
+  padding: 16px 22px; /* Left spacing added */
   border-bottom: 1px dotted #4d7b8a;
 
   font-size: 18px;
@@ -105,41 +108,73 @@
 .feature-icon {
   font-size: 22px;
   color: #16485a;
+
+  min-width: 24px;
+  flex-shrink: 0;
 }
 
+.feature-item span {
+  flex: 1;
+  line-height: 1.5;
+}
 
-/* Tablet Responsive */
-
+/* ===========================
+        Tablet
+=========================== */
 
 @media screen and (max-width: 1024px) {
+
   .packages-main-container {
     grid-template-columns: repeat(2, 1fr);
     padding: 25px;
+    gap: 25px;
   }
 
   .package-title {
-    font-size: 30px;
+    font-size: 22px;
   }
 
   .grid-image {
     height: 220px;
   }
 
+  .package-label {
+    padding: 12px 25px;
+  }
+
   .package-label p {
     font-size: 16px;
   }
+
+  .reviews-text {
+    font-size: 20px;
+  }
+
+  .feature-item {
+    padding: 14px 20px;
+    font-size: 17px;
+  }
+
+  .feature-icon {
+    font-size: 20px;
+    min-width: 22px;
+  }
 }
 
+/* ===========================
+        Mobile
+=========================== */
 
-/* Mobile Responsive */
 @media screen and (max-width: 768px) {
+
   .packages-main-container {
     grid-template-columns: 1fr;
     padding: 20px;
+    gap: 25px;
   }
 
   .package-title {
-    font-size: 28px;
+    font-size: 22px;
   }
 
   .grid-image {
@@ -150,6 +185,7 @@
     flex-direction: column;
     align-items: flex-start;
     gap: 10px;
+    padding: 18px;
   }
 
   .reviews-text {
@@ -157,15 +193,18 @@
   }
 
   .feature-item {
+    padding: 14px 18px;
+    gap: 12px;
     font-size: 16px;
   }
 
   .feature-icon {
     font-size: 18px;
+    min-width: 20px;
   }
 
   .package-label {
-    padding: 10px 20px;
+    padding: 10px 18px;
   }
 
   .package-label p {
@@ -173,10 +212,16 @@
   }
 }
 
-
-/* Small Mobile */
+/* ===========================
+      Small Mobile
+=========================== */
 
 @media screen and (max-width: 480px) {
+
+  .packages-main-container {
+    padding: 15px;
+  }
+
   .images-grid-container {
     grid-template-columns: 1fr;
   }
@@ -186,15 +231,41 @@
   }
 
   .package-title {
-    font-size: 24px;
+    font-size: 20px;
+    margin-bottom: 18px;
   }
 
   .package-label {
-    width: 80%;
+    width: 85%;
     text-align: center;
+    padding: 10px;
   }
 
   .package-label p {
+    font-size: 14px;
     white-space: normal;
+  }
+
+  .reviews-row {
+    padding: 15px;
+  }
+
+  .reviews-text {
+    font-size: 16px;
+  }
+
+  .star-icon {
+    font-size: 16px;
+  }
+
+  .feature-item {
+    padding: 12px 16px;
+    gap: 10px;
+    font-size: 15px;
+  }
+
+  .feature-icon {
+    font-size: 17px;
+    min-width: 18px;
   }
 }
